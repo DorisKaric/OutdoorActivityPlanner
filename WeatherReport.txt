@@ -1,0 +1,39 @@
+SMART OUTDOOR ACTIVITY PLANNER - RECOMMENDATION REPORT
+Generated: 2026-12-07 9:45 PM
+
+Location: Norman, Oklahoma
+Activity: Campus Market
+
+Your Preferences
+  Temperature range:          30F to 70F
+  Max precipitation chance:   30%
+  Max wind speed:             20 mph
+
+7-Day Forecast
+-----------------------------------------------------------------
+Date         High / Low (F) Rain (%)  Wind (mph)  Result
+-----------------------------------------------------------------
+Mon Dec 7    49 / 32        0         8           Recommended
+Tue Dec 8    49 / 32        1         7           Recommended
+Wed Dec 9    52 / 36        1         19          Recommended
+Thu Dec 10   55 / 40        0         18          Recommended
+Fri Dec 11   62 / 41        0         25          Not Recommended
+Sat Dec 12   64 / 46        1         25          Not Recommended
+Sun Dec 13   47 / 38        4         22          Acceptable
+-----------------------------------------------------------------
+
+Recommendation Summary
+  Recommended:      4 day(s)
+  Acceptable:       1 day(s)
+  Not Recommended:  2 day(s)
+
+Reasons
+  Mon Dec 7: Recommended - all conditions are within your preferences.
+  Tue Dec 8: Recommended - all conditions are within your preferences.
+  Wed Dec 9: Recommended - all conditions are within your preferences.
+  Thu Dec 10: Recommended - all conditions are within your preferences.
+  Fri Dec 11: Not Recommended - wind speed of 25 mph significantly exceeds your limit of 20 mph.
+  Sat Dec 12: Not Recommended - wind speed of 25 mph significantly exceeds your limit of 20 mph.
+  Sun Dec 13: Acceptable - wind speed of 22 mph slightly exceeds your limit of 20 mph.
+
+Weather data provider: Open-Meteo (https://open-meteo.com/)
